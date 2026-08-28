@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TopDeals - Curated Tech & Lifestyle Recommendations</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body class="bg-gray-50 text-gray-800 font-sans">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i class="fa-solid fa-fire text-orange-500 text-2xl"></i>
+                <span class="text-xl font-bold tracking-tight text-gray-900">Top<span class="text-orange-500">Deals</span></span>
+            </div>
+            <nav class="hidden md:flex space-x-6 text-sm font-medium text-gray-600">
+                <a href="#products" class="hover:text-orange-500 transition">Products</a>
+                <a href="#categories" class="hover:text-orange-500 transition">Categories</a>
+                <a href="#about" class="hover:text-orange-500 transition">About</a>
+            </nav>
+            <a href="#products" class="bg-orange-500 text-white px-4 py-2 rounded-lg text-sm font-medium hover:bg-orange-600 transition">Browse Deals</a>
+        </div>
+    </header>
+
+    <section class="bg-gradient-to-r from-gray-900 to-gray-800 text-white py-20 px-4 text-center">
+        <div class="max-w-3xl mx-auto">
+            <span class="bg-orange-500/20 text-orange-400 text-xs font-semibold px-3 py-1 rounded-full uppercase tracking-wider">Handpicked & Verified</span>
+            <h1 class="text-4xl md:text-5xl font-extrabold mt-4 mb-6 leading-tight">Find the Best Products at the Best Prices</h1>
+            <p class="text-gray-300 text-base md:text-lg mb-8">We test, review, and compare top-rated products so you don't have to. Save time and money with our trusted recommendations.</p>
+            <a href="#products" class="bg-orange-500 hover:bg-orange-600 text-white font-semibold px-8 py-3 rounded-xl shadow-lg transition duration-200">Explore Top Picks</a>
+        </div>
+    </section>
+
+    <main id="products" class="max-w-7xl mx-auto px-4 py-16">
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-bold text-gray-900">Featured Recommendations</h2>
+            <p class="text-gray-500 mt-2">Click through to secure the best current offers.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+                <div>
+                    <div class="relative h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=600&q=80" alt="Wireless Headphones" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-xs font-bold px-2.5 py-1 rounded-md text-orange-600 shadow">Best Value</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-amber-400 text-sm mb-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star-half-stroke"></i>
+                            <span class="text-gray-500 text-xs ml-2">(4.8 / 120+ reviews)</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Pro Wireless Noise-Canceling Headphones</h3>
+                        <p class="text-gray-600 text-sm mb-4">Experience crystal-clear sound, 40-hour battery life, and supreme comfort for all-day listening.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xl font-extrabold text-gray-900">$149.99</span>
+                        <span class="text-xs text-gray-400 line-through">$199.99</span>
+                    </div>
+                    <a href="#" target="_blank" rel="nofollow" class="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-medium py-2.5 rounded-xl transition">
+                        Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+                <div>
+                    <div class="relative h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=600&q=80" alt="Smart Watch" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-xs font-bold px-2.5 py-1 rounded-md text-emerald-600 shadow">Top Rated</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-amber-400 text-sm mb-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(5.0 / 300+ reviews)</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Ultra Fitness & Health Smartwatch</h3>
+                        <p class="text-gray-600 text-sm mb-4">Monitor your heart rate, blood oxygen, sleep patterns, and daily workouts with high precision.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xl font-extrabold text-gray-900">$89.00</span>
+                        <span class="text-xs text-gray-400 line-through">$120.00</span>
+                    </div>
+                    <a href="#" target="_blank" rel="nofollow" class="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-medium py-2.5 rounded-xl transition">
+                        Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden flex flex-col justify-between hover:shadow-md transition">
+                <div>
+                    <div class="relative h-48 bg-gray-200">
+                        <img src="https://images.unsplash.com/photo-1526170375885-4d8ecf77b99f?auto=format&fit=crop&w=600&q=80" alt="Instant Camera" class="w-full h-full object-cover">
+                        <span class="absolute top-3 right-3 bg-white/90 backdrop-blur text-xs font-bold px-2.5 py-1 rounded-md text-blue-600 shadow">Popular</span>
+                    </div>
+                    <div class="p-6">
+                        <div class="flex items-center text-amber-400 text-sm mb-2">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-regular fa-star"></i>
+                            <span class="text-gray-500 text-xs ml-2">(4.2 / 85+ reviews)</span>
+                        </div>
+                        <h3 class="text-lg font-bold text-gray-900 mb-2">Compact Vintage Instant Camera</h3>
+                        <p class="text-gray-600 text-sm mb-4">Capture physical memories instantly with automatic exposure control and fun retro color options.</p>
+                    </div>
+                </div>
+                <div class="p-6 pt-0">
+                    <div class="flex items-center justify-between mb-4">
+                        <span class="text-xl font-extrabold text-gray-900">$69.99</span>
+                    </div>
+                    <a href="#" target="_blank" rel="nofollow" class="block w-full text-center bg-orange-500 hover:bg-orange-600 text-white font-medium py-2.5 rounded-xl transition">
+                        Check Price on Amazon <i class="fa-solid fa-arrow-up-right-from-square ml-1 text-xs"></i>
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <footer class="bg-white border-t border-gray-100 py-8 px-4 text-center text-sm text-gray-500">
+        <div class="max-w-7xl mx-auto space-y-3">
+            <p>&copy; 2026 TopDeals. All rights reserved.</p>
+            <p class="text-xs text-gray-400 max-w-xl mx-auto">
+                Disclaimer: We are reader-supported. When you buy through links on our site, we may earn an affiliate commission at no additional cost to you.
+            </p>
+        </div>
+    </footer>
+
+</body>
+</html>
+  
